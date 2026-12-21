@@ -1,19 +1,15 @@
-# cucu0628
+<a href="https://github.com/cucu0628">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+    <source media="(prefers-color-scheme: light)" srcset="light_mode.svg">
+    <img alt="cucu0628.qml — Fedora Linux, Hyprland, Vellum Shell, VS Code; QML, C++, TypeScript; projects and GitHub stats" src="dark_mode.svg">
+  </picture>
+</a>
 
-I build software for the Linux desktop I use every day: a shell, a music player, and small things that make the setup feel right.
+### Projects
 
-## Vellum Shell
-
-My desktop shell for Hyprland, built with Quickshell. It brings together the bar, launcher, notifications, media, settings, and appearance controls.
-
-[![Vellum Shell dashboard on a purple lakeside desktop](assets/vellum-overview.png)](https://github.com/cucu0628/vellum_shell)
-
-`QML` · `Rust` · `Hyprland` &nbsp; [Explore Vellum Shell →](https://github.com/cucu0628/vellum_shell)
-
-## Other projects
-
-- **[Hibiki](https://github.com/cucu0628/Hibiki)** — a Qt 6 music player with a local library and MPRIS support. It follows Vellum Shell's theme.
-- **[Deskmate](https://github.com/cucu0628/omarchy-deskmate)** — an animated companion for Omarchy that wanders around the desktop and can travel between monitors.
-- **[Varnished Horizon](https://github.com/cucu0628/varnished-horizon)** — a warm, painterly dark theme for Omarchy.
+- **[Vellum Shell](https://github.com/cucu0628/vellum_shell)** — my desktop shell for Hyprland, built with Quickshell: bar, launcher, notifications, media and settings.
+- **[Hibiki](https://github.com/cucu0628/Hibiki)** — a Qt 6 music player with a local library and MPRIS support, following Vellum Shell's theme.
+- **[Slopfall](https://github.com/cucu0628/slopfall)** — a browser survivor roguelite, [playable here](https://cucu0628.github.io/slopfall/).
 
 [All repositories →](https://github.com/cucu0628?tab=repositories)
